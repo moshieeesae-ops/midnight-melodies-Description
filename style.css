@@ -25,6 +25,13 @@ p {
 
 .song-card {
     background-color: #fff0f6;
+.song-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
     border: 2px solid #f5c2d7;
     border-radius: 20px;
     padding: 20px;
