@@ -1,7 +1,9 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>midnight melodies ♡</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -31,53 +33,58 @@
 
         <div class="song-list">
 
+            <!-- SONG 01 -->
             <div class="song-card">
                 <div class="cover cover-one">☁️ ♡</div>
                 <p class="number">01 — FIRST SONG</p>
                 <h3>blue</h3>
                 <p>yung kai</p>
-                <audio controls>
+                <audio controls preload="none">
                     <source src="yung%20kai%20-%20blue.m4a" type="audio/mp4">
                 </audio>
             </div>
 
+            <!-- SONG 02 -->
             <div class="song-card">
                 <div class="cover cover-two">🌷 ♡</div>
                 <p class="number">02 — SECOND SONG</p>
                 <h3>be like you</h3>
                 <p>the ivy</p>
-                <audio controls>
-                    <source src="The%20ivy-%20be%20like%20you.m4a" type="audio/mp4">
+                <audio controls preload="none">
+                    <source src="The%20Ivy%20-%20Be%20Like%20You.m4a" type="audio/mp4">
                 </audio>
             </div>
 
+            <!-- SONG 03 -->
             <div class="song-card">
                 <div class="cover cover-three">🧸 ♡</div>
                 <p class="number">03 — THIRD SONG</p>
                 <h3>comethru</h3>
                 <p>jeremy zucker</p>
-                <audio controls>
-                    <source src="Jeremy%20zucker%20-comethru.m4a" type="audio/mp4">
+                <audio controls preload="none">
+                    <source src="Jeremy%20Zucker%20-%20comethru.m4a" type="audio/mp4">
                 </audio>
             </div>
 
+            <!-- SONG 04 -->
             <div class="song-card">
                 <div class="cover cover-four">🌸 ♡</div>
                 <p class="number">04 — FOURTH SONG</p>
                 <h3>life goes on</h3>
                 <p>the ridleys</p>
-                <audio controls>
-                    <source src="the%20ridleys%20life%20goes%20on.m4a" type="audio/mp4">
+                <audio controls preload="none">
+                    <source src="%23%20The%20Ridleys%20-%20Life%20Goes%20On.m4a" type="audio/mp4">
                 </audio>
             </div>
 
+            <!-- SONG 05 -->
             <div class="song-card">
                 <div class="cover cover-five">🎀 ♡</div>
                 <p class="number">05 — FIFTH SONG</p>
-                <h3>stop the wedding</h3>
+                <h3>stop the wedding!</h3>
                 <p>ashe</p>
-                <audio controls>
-                    <source src="Ashe%20stop%20the%20wedding.m4a" type="audio/mp4">
+                <audio controls preload="none">
+                    <source src="Ashe%20-%20Stop%20The%20Wedding%21.m4a" type="audio/mp4">
                 </audio>
             </div>
 
@@ -106,7 +113,8 @@
             let found = 0;
 
             cards.forEach(function(card) {
-                const matches = card.textContent.toLowerCase()
+                const matches = card.textContent
+                    .toLowerCase()
                     .includes(search.value.toLowerCase());
 
                 card.style.display = matches ? "block" : "none";
