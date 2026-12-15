@@ -3,89 +3,141 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
-    padding: 25px;
-    background: linear-gradient(135deg, #ffe6f0, #fff5fa);
-    color: #66334d;
-    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: linear-gradient(135deg, #fff0f6, #ffe0ed, #fff7fa);
+    color: #70445b;
+    font-family: Georgia, serif;
     text-align: center;
 }
 
 header {
-    padding: 35px 10px;
+    padding: 45px 10px 30px;
 }
 
 header h1 {
-    color: #d63384;
-    font-size: 38px;
+    color: #c94f87;
+    font-size: 42px;
+    margin: 12px 0;
 }
 
 header p {
-    color: #9b6480;
+    color: #a36d88;
+}
+
+.tiny {
+    letter-spacing: 3px;
+    font-size: 12px;
 }
 
 nav {
-    margin: 20px 0 35px;
+    margin: 20px 0 40px;
 }
 
 nav a {
-    color: #d63384;
+    color: #c94f87;
     text-decoration: none;
+    margin: 12px;
     font-weight: bold;
-    margin: 10px;
 }
 
 h2 {
-    color: #d63384;
+    color: #c94f87;
+}
+
+.subtitle {
+    color: #a36d88;
+}
+
+#songSearch {
+    width: 90%;
+    max-width: 400px;
+    padding: 15px;
+    border: 1px solid #edb5ce;
+    border-radius: 30px;
+    outline: none;
+    margin: 20px 0;
+    background: white;
+    color: #70445b;
 }
 
 .song-card {
-    background: white;
-    border: 2px solid #f5c2d7;
+    background: rgba(255,255,255,0.9);
+    border: 1px solid #f2c6da;
     border-radius: 22px;
-    padding: 25px;
+    padding: 22px;
     margin: 25px auto;
     max-width: 360px;
-    box-shadow: 0 5px 15px #e6b5cc;
+    box-shadow: 0 6px 18px #e9c4d5;
     transition: 0.3s;
 }
 
 .song-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
 }
 
 .cover {
-    background: linear-gradient(135deg, #ffc1dc, #f7d8ec);
-    width: 180px;
-    height: 180px;
+    height: 210px;
+    max-width: 100%;
     border-radius: 18px;
-    margin: auto;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
     font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.cover-one {
+    background: linear-gradient(135deg, #b9d9ef, #e8dafa);
+}
+
+.cover-two {
+    background: linear-gradient(135deg, #f8c9dc, #fce8ef);
+}
+
+.cover-three {
+    background: linear-gradient(135deg, #d8c8eb, #f4d8e8);
+}
+
+.cover-four {
+    background: linear-gradient(135deg, #f6c4cf, #f8e1d7);
+}
+
+.cover-five {
+    background: linear-gradient(135deg, #f3b8d1, #e7c9ed);
+}
+
+.number {
+    color: #c77b9e;
+    font-size: 11px;
+    letter-spacing: 2px;
 }
 
 .song-card h3 {
-    color: #d63384;
+    color: #c94f87;
+    font-size: 23px;
+    margin-bottom: 5px;
 }
 
 .song-card p {
-    color: #9b6480;
+    color: #98718a;
 }
 
 audio {
     width: 100%;
-    margin-top: 12px;
+    margin-top: 15px;
 }
 
 #about {
-    margin: 60px 0 30px;
+    margin: 60px auto 40px;
 }
 
 footer {
     padding: 25px;
-    color: #d63384;
+    color: #c94f87;
 }
