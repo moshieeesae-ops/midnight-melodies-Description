@@ -8,8 +8,9 @@
 <body>
 
     <header>
-        <h1>୨୧ midnight melodies</h1>
-        <p>your little corner of music ♡</p>
+        <p class="tiny">୨୧ a little music diary ୨୧</p>
+        <h1>midnight melodies</h1>
+        <p>your favorite songs, all in one place ♡</p>
     </header>
 
     <nav>
@@ -20,42 +21,102 @@
 
     <main id="home">
         <h2 id="playlist">♡ my playlist</h2>
-        <p>songs for your midnight thoughts.</p>
+        <p class="subtitle">songs that feel like memories.</p>
 
-        <div class="song-card">
-            <div class="cover">♡</div>
-            <h3>blue</h3>
-            <p>yung kai</p>
-            <audio controls>
-                <source src="yung%20kai%20-%20blue.m4a" type="audio/mp4">
-            </audio>
+        <input
+            type="text"
+            id="songSearch"
+            placeholder="search your favorite song... ♡"
+        >
+
+        <div class="song-list">
+
+            <div class="song-card">
+                <div class="cover cover-one">☁️ ♡</div>
+                <p class="number">01 — FIRST SONG</p>
+                <h3>blue</h3>
+                <p>yung kai</p>
+                <audio controls>
+                    <source src="yung%20kai%20-%20blue.m4a" type="audio/mp4">
+                </audio>
+            </div>
+
+            <div class="song-card">
+                <div class="cover cover-two">🌷 ♡</div>
+                <p class="number">02 — SECOND SONG</p>
+                <h3>be like you</h3>
+                <p>the ivy</p>
+                <audio controls>
+                    <source src="The%20ivy-%20be%20like%20you.m4a" type="audio/mp4">
+                </audio>
+            </div>
+
+            <div class="song-card">
+                <div class="cover cover-three">🧸 ♡</div>
+                <p class="number">03 — THIRD SONG</p>
+                <h3>comethru</h3>
+                <p>jeremy zucker</p>
+                <audio controls>
+                    <source src="Jeremy%20zucker%20-comethru.m4a" type="audio/mp4">
+                </audio>
+            </div>
+
+            <div class="song-card">
+                <div class="cover cover-four">🌸 ♡</div>
+                <p class="number">04 — FOURTH SONG</p>
+                <h3>life goes on</h3>
+                <p>the ridleys</p>
+                <audio controls>
+                    <source src="the%20ridleys%20life%20goes%20on.m4a" type="audio/mp4">
+                </audio>
+            </div>
+
+            <div class="song-card">
+                <div class="cover cover-five">🎀 ♡</div>
+                <p class="number">05 — FIFTH SONG</p>
+                <h3>stop the wedding</h3>
+                <p>ashe</p>
+                <audio controls>
+                    <source src="Ashe%20stop%20the%20wedding.m4a" type="audio/mp4">
+                </audio>
+            </div>
+
         </div>
 
-        <div class="song-card">
-            <div class="cover">୨୧</div>
-            <h3>blue — again</h3>
-            <p>yung kai</p>
-            <audio controls>
-                <source src="yung%20kai%20-%20blue.m4a" type="audio/mp4">
-            </audio>
-        </div>
-
-        <div class="song-card">
-            <div class="cover">♡</div>
-            <h3>blue — replay</h3>
-            <p>yung kai</p>
-            <audio controls>
-                <source src="yung%20kai%20-%20blue.m4a" type="audio/mp4">
-            </audio>
-        </div>
+        <p id="noResults" style="display:none;">
+            no songs found ♡
+        </p>
     </main>
 
     <section id="about">
         <h2>about us ♡</h2>
-        <p>a little corner made for music lovers.</p>
+        <p>a little corner for people who find comfort in music.</p>
     </section>
 
-    <footer>made with love ♡</footer>
+    <footer>
+        made with love ୨୧
+    </footer>
+
+    <script>
+        const search = document.getElementById("songSearch");
+        const cards = document.querySelectorAll(".song-card");
+        const noResults = document.getElementById("noResults");
+
+        search.addEventListener("input", function() {
+            let found = 0;
+
+            cards.forEach(function(card) {
+                const matches = card.textContent.toLowerCase()
+                    .includes(search.value.toLowerCase());
+
+                card.style.display = matches ? "block" : "none";
+
+                if (matches) found++;
+            });
+
+            noResults.style.display = found ? "none" : "block";
+        });
+    </script>
 
 </body>
 </html>
