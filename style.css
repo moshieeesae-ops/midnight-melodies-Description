@@ -78,3 +78,7 @@ audio {
     transform: translateY(-8px);
     box-shadow: 0 8px 20px #e6b5cc;
 }
+body {
+    background: linear-gradient(135deg, #ffe6f0, #fff0f6, #fce4ec);
+    background-attachment: fixed;
+}
