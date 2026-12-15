@@ -70,3 +70,11 @@ nav a:hover {
 audio {
     width: 100%;
 }
+.song-card {
+    transition: 0.3s;
+}
+
+.song-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px #e6b5cc;
+}
