@@ -24,6 +24,22 @@ p {
     box-shadow: 0 4px 15px #e6b5cc;
 
 .song-card {
+
+nav {
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: #d63384;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #66334d;
+}
+
     background-color: #fff0f6;
 .song-card img {
     width: 180px;
