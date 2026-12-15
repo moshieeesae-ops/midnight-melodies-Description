@@ -1,63 +1,91 @@
 
-body {
-    background: linear-gradient(135deg, #ffe6f0, #fff0f6, #fce4ec);
-    background-attachment: fixed;
-    color: #66334d;
-    text-align: center;
-    font-family: Arial, sans-serif;
-    padding: 30px;
+* {
+    box-sizing: border-box;
 }
 
-h1 {
+body {
+    margin: 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #ffe6f0, #fff5fa);
+    color: #66334d;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 35px 10px;
+}
+
+header h1 {
     color: #d63384;
-    font-size: 40px;
+    font-size: 38px;
+}
+
+header p {
+    color: #9b6480;
+}
+
+nav {
+    margin: 20px 0 35px;
+}
+
+nav a {
+    color: #d63384;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
 }
 
 h2 {
     color: #d63384;
 }
 
-p {
-    font-size: 16px;
-}
-
-nav {
-    margin: 25px;
-}
-
-nav a {
-    color: #d63384;
-    text-decoration: none;
-    margin: 12px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #66334d;
-}
-
 .song-card {
     background: white;
     border: 2px solid #f5c2d7;
-    border-radius: 20px;
+    border-radius: 22px;
     padding: 25px;
     margin: 25px auto;
-    max-width: 350px;
-    box-shadow: 0 4px 15px #e6b5cc;
+    max-width: 360px;
+    box-shadow: 0 5px 15px #e6b5cc;
     transition: 0.3s;
 }
 
 .song-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 20px #e6b5cc;
+    transform: translateY(-6px);
+}
+
+.cover {
+    background: linear-gradient(135deg, #ffc1dc, #f7d8ec);
+    width: 180px;
+    height: 180px;
+    border-radius: 18px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 55px;
+}
+
+.song-card h3 {
+    color: #d63384;
+}
+
+.song-card p {
+    color: #9b6480;
 }
 
 audio {
     width: 100%;
-    margin-top: 15px;
+    margin-top: 12px;
 }
 
 #about {
-    margin-top: 50px;
-    padding: 20px;
+    margin: 60px 0 30px;
+}
+
+footer {
+    padding: 25px;
+    color: #d63384;
 }
